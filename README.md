@@ -107,7 +107,7 @@ Puedes modificar en el código:
 
 **Floppy**  
 Creador del complemento y del sistema de restauración de bordes.
-
+Dudas o bugs reportar a @Abraham0611
 ---
 
 ##  Licencia
