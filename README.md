@@ -1,4 +1,4 @@
-# Excel_Resaltador_FilaColumna
+
 # Excel Resaltador de Fila y Columna
 
 Complemento (.xlam) para Microsoft Excel que resalta dinámicamente la **fila y columna activa** mediante bordes exteriores. Diseñado para mejorar la visibilidad de la celda seleccionada sin alterar el contenido ni la estructura del libro.
